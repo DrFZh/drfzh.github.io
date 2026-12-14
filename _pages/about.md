@@ -62,11 +62,17 @@ __Journal Articles__
 
 [J] Z.H. Gao, Y.C. Li, X.Q. Luo, L.D. Wang, 张锦绣, 王继河, 张凡. Cooperative net-based interception trajectory planning for multi-UAV counter-UAS defense. _submitted_​
 
+<!--
 [J] 郝立维, C. Liu, 范才智, 张凡, 李化义. Finite-budget policy optimization under high-order safety constraints for orbital games with multiple noncooperative targets. _under review_
+-->
+
 
 [J] S.Y. Meng, 孟范伟, 张凡, Madjid Haddad, Marouane Alma, Ali Zemouche. Distributed high-gain/LMI state estimation for vehicle platoons. _under review_
+-->
 
+<!--
 [J] Q.T. Lai, Z.M. Yang, 张凡, 郝立维, 范才智. Safe cooperative desired-distance fencing guidance for a 3D unknown maneuver target. _under review_
+-->
 
 [J] C. Liu, 郝立维, 叶东, 张凡, 范才智. Fully distributed fencing control of an unknown maneuver target by multi-agent systems under external disturbances. _under review_
 
