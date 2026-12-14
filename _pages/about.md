@@ -326,8 +326,8 @@ __Former postdocs__
 2023.9 - 2026.8: <a href="https://eng.stu.edu.cn/info/1084/15351.htm" style="color:black;text-decoration:none" title="访问其主页">王宏福</a> (讲师, 汕大) 
 
 
-<span class='anchor' id='Equipments'></span>
-# 🧰 Equipments
+<span class='anchor' id='Platforms'></span>
+# 🧰 Platforms
 
 <div aligh="left">
 <img src="../images/集群仿真系统.SVG"
