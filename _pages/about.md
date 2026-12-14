@@ -24,6 +24,7 @@ I received both the B.S. degree (advised by Prof. 何平) and the M.S. degree (a
 
 <span class='anchor' id='News'></span>
 # 🔔 News
+<a href="https://saa.sysu.edu.cn/article/866" style="color:black;text-decoration:none" title="访问其主页">“跨域无人系统与集群智能”团队</a>有2027年秋季入学的硕士生、博士生指标，欢迎联系、报考！
 
 
 <span class='anchor' id='ResearchInterests'></span>
