@@ -17,7 +17,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-🔥 诚邀 自动化、机器人、应用数学 等控制相关专业的同学一起攻关 <font color="blue">协同反无跨域集群</font> 方向的前沿技术<!--, 详见团队负责人<a href="https://saa.sysu.edu.cn/teacher/448" style="color:black;text-decoration:none" title="访问其主页">张锦绣</a>教授主页.-->
+🔥 诚邀 自动化、机器人、应用数学、人工智能 等相关专业的同学一起攻关 <font color="blue">协同反无跨域集群</font> 方向的前沿技术<!--, 详见团队负责人<a href="https://saa.sysu.edu.cn/teacher/448" style="color:black;text-decoration:none" title="访问其主页">张锦绣</a>教授主页.-->
 
 I received both the B.S. degree (advised by Prof. 何平) and the M.S. degree (advised by Prof. <a href="https://teacher.bupt.edu.cn/zhangshijie/zh_CN/index/239968/list/index.htm" style="color:black;text-decoration:none" title="访问其主页">张世杰</a>) from Harbin Institute of Technology, and the double Ph.D. degrees from HIT (advised by Prof. 张迎春) and University of Groningen (advised by Prof. Harry Trentelman and Prof. Jacquelien Scherpen). Before joining SYSU, I worked successively in City University of Hong Kong (hosted by Prof. Prof. <a href="https://www.cityu.edu.hk/en/mne/people/academic-staff/mne-faculty/prof-feng-gang" style="color:black;text-decoration:none" title="访问其主页">冯刚</a> and <a href="https://www.cityu.edu.hk/mne/people/academic-staff/mne-faculty/prof-liu-lu" style="color:black;text-decoration:none" title="访问其主页">刘璐</a>), Southeast University (hosted by Prof. <a href="https://math.seu.edu.cn/yww/list.htm" style="color:black;text-decoration:none" title="访问其主页">虞文武</a>), and Delft University of Technology (hosted by Prof. Tamás Keviczky). I also visited the Institute of Systems Science (hosted by Prof. <a href="https://see.tongji.edu.cn/info/1377/10305.htm" style="color:black;text-decoration:none" title="访问其主页">洪奕光</a>), and the Intelligent Biomimetic Design Lab (hosted by Prof. <a href="https://www.coe.pku.edu.cn/teaching/all_time/7139.html" style="color:black;text-decoration:none" title="访问其主页">谢广明</a>), for weeks.
 
@@ -31,7 +31,7 @@ I received both the B.S. degree (advised by Prof. 何平) and the M.S. degree (a
 
 - Cooperative Target Estimation, Pointing and Fencing Control
 
-- Cooperative Computation via Distributed Neurodynamics
+- Cooperative Computation via Distributed Neurodynamic Optimization
 
 - RL-Enhanced Distributed Coordination
 
@@ -58,9 +58,9 @@ I received both the B.S. degree (advised by Prof. 何平) and the M.S. degree (a
 
 __Journal Articles__
 
-[J] Z.H. Gao, Y.C. Li, X.Q. Luo, L.D. Wang, 张锦绣, 王继河, 张凡. Cooperative net-based interception trajectory planning for multi-UAV counter-UAS defense. _submitted_​
+[J] Y.H. Zhi, Z.M. Yang, R.T. Zhong, 张雨浓, 张凡. A predefined-time integral-coupled zeroing neural network with 11-instant discretization for time-varying bearing-only target localization. _submitted_
 
-[J] 何金刚, Q.T. Lai, 王宏福, 张凡, 孟中杰. Peaking-free high-gain observer based guidance for 3D three-body engagements under noisy LOS-angle measurements. _under review_
+[J] Z.H. Gao, Y.C. Li, X.Q. Luo, L.D. Wang, 张锦绣, 王继河, 张凡. Cooperative net-based interception trajectory planning for multi-UAV counter-UAS defense. _submitted_​
 
 [J] 郝立维, C. Liu, 范才智, 张凡, 李化义. Finite-budget policy optimization under high-order safety constraints for orbital games with multiple noncooperative targets. _under review_
 
@@ -75,6 +75,8 @@ __Journal Articles__
 [J] 王宏福, M. Tang, Z.M. Yang, 范正平, 张凡. Filtered feedback-cascaded high-gain observers for high-order systems in observability canonical form under high-frequency measurement noise.  _under review_
 
 [J] Y.C. Li, 夏卫国, 张凡, 曹明. Cooperative target-pointing control of multi-robot systems without global coordinate frame. _under review 2nd round_
+
+[J] 何金刚, Q.T. Lai, 王宏福, 张凡, 孟中杰. Peaking-free high-gain observer based guidance for 3D three-body engagements under noisy LOS-angle measurements. International Journal of Aeronautical and Space Sciences, _accepted_, 2026
 
 [J] Z.M. Yang, R.T. Zhong, Y.H. Zhi, 张雨浓, 李帅, 张凡. Predefined-time integral reciprocal ZNN model and its discrete-time algorithm for bearing-only dynamic 3D localization. Applied Soft Computing, _online_, December 2026
 
