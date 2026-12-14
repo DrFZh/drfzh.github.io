@@ -78,7 +78,7 @@ __Journal Articles__
 
 [J] R.T. Zhong, Z.M. Yang, J.L. Chen, 张雨浓, 李帅, 张凡. Predefined-time bearing-only mobile localization: An integral reciprocal zeroing neural network solution. _under review_
 
-[J] 王宏福, M. Tang, Z.M. Yang, 范正平, 张凡. Filtered feedback-cascaded high-gain observers for high-order systems in observability canonical form under high-frequency measurement noise.  _under review_
+[J] 王宏福, 李文博, 张锦绣, 王继河, 张凡. Robust output-feedback QP-MPC of space inertial sensors with input constraints and measurement noise via a filtered low-power cascade observer. _under review_
 
 [J] Y.C. Li, 夏卫国, 张凡, 曹明. Cooperative target-pointing control of multi-robot systems without global coordinate frame. _under review 2nd round_
 
@@ -159,9 +159,9 @@ __Journal Articles__
 ___
 __国内期刊__
 
-[5] 祝竺, 张凡, Z.M. Yang, 张倩云, 谢进进, 徐毅. 空间惯性传感器数字驱动建模及仿真验证. 南京航空航天大学学报, 待刊出, 2026
+[5] 祝竺, 张凡, Z.M. Yang, 张倩云, 谢进进, 徐毅. 空间惯性传感器数字驱动建模及仿真验证. 南京航空航天大学学报, _待刊出_, 2026
 
-[4] C. Liu, Z.N. Lai, 王继河, 张锦绣, 张凡, 杨淑洁. 空-海-潜跨域无人集群预设时间目标合围控制. 国防科技大学学报, 待刊出, 2026
+[4] C. Liu, Z.N. Lai, 王继河, 张锦绣, 张凡, 杨淑洁. 空-海-潜跨域无人集群预设时间目标合围控制. 国防科技大学学报, _待刊出_, 2026
 
 [3] 何金刚, 张凡, 孟中杰, 周赢. 低过载比多弹自组织协同围捕打击方法. 国防科技大学学报, 48(1):175-182, 2026
 
