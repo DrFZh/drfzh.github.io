@@ -66,7 +66,7 @@ __Journal Articles__
 [J] 郝立维, C. Liu, 范才智, 张凡, 李化义. Finite-budget policy optimization under high-order safety constraints for orbital games with multiple noncooperative targets. _under review_
 -->
 
-
+<!--
 [J] S.Y. Meng, 孟范伟, 张凡, Madjid Haddad, Marouane Alma, Ali Zemouche. Distributed high-gain/LMI state estimation for vehicle platoons. _under review_
 -->
 
@@ -159,7 +159,9 @@ __Journal Articles__
 ___
 __国内期刊__
 
-[ ] C. Liu, Z.N. Lai, 王继河, 张锦绣, 张凡, 杨淑洁. 空-海-潜跨域无人集群预设时间目标合围控制. 已投, 2026
+[5] 祝竺, 张凡, Z.M. Yang, 张倩云, 谢进进, 徐毅. 空间惯性传感器数字驱动建模及仿真验证. 南京航空航天大学学报, 待刊出, 2026
+
+[4] C. Liu, Z.N. Lai, 王继河, 张锦绣, 张凡, 杨淑洁. 空-海-潜跨域无人集群预设时间目标合围控制. 国防科技大学学报, 待刊出, 2026
 
 [3] 何金刚, 张凡, 孟中杰, 周赢. 低过载比多弹自组织协同围捕打击方法. 国防科技大学学报, 48(1):175-182, 2026
 
@@ -209,9 +211,9 @@ __Conference Proceedings__
 <span class='anchor' id='Projects'></span>
 # 💰 Projects
 
-XXX前端软件开发
+   前端软件开发
 
-多X柔性编队围捕制导控制技术研究
+多 柔性编队围捕制导控制技术研究
 
 惯性传感器多自由度控制方法研究
 
